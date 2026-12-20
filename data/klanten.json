@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "naam": "Sanne de Vries",
+    "bedrijf": "De Vries Logistiek",
+    "email": "sanne@devrieslogistiek.nl",
+    "telefoon": "06-12345678",
+    "stad": "Hillegom",
+    "status": "actief"
+  },
+  {
+    "id": 2,
+    "naam": "Mark Jansen",
+    "bedrijf": "Jansen Bouw",
+    "email": "mark@jansenbouw.nl",
+    "telefoon": "06-23456789",
+    "stad": "Haarlem",
+    "status": "actief"
+  },
+  {
+    "id": 3,
+    "naam": "Fatima El Amrani",
+    "bedrijf": "Foodpack Ruiten",
+    "email": "fatima@foodpackruiten.nl",
+    "telefoon": "06-34567890",
+    "stad": "Lisse",
+    "status": "actief"
+  },
+  {
+    "id": 4,
+    "naam": "Peter Bakker",
+    "bedrijf": "Bakker Installaties",
+    "email": "peter@bakkerinstallaties.nl",
+    "telefoon": "06-45678901",
+    "stad": "Leiden",
+    "status": "inactief"
+  },
+  {
+    "id": 5,
+    "naam": "Lotte Vermeer",
+    "bedrijf": "Vermeer Tuinbouw",
+    "email": "lotte@vermeertuinbouw.nl",
+    "telefoon": "06-56789012",
+    "stad": "Noordwijkerhout",
+    "status": "actief"
+  },
+  {
+    "id": 6,
+    "naam": "Ahmed Yilmaz",
+    "bedrijf": "Yilmaz Transport",
+    "email": "ahmed@yilmaztransport.nl",
+    "telefoon": "06-67890123",
+    "stad": "Sassenheim",
+    "status": "prospect"
+  }
+]
